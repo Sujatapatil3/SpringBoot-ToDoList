@@ -94,7 +94,7 @@ spring.jpa.show-sql=true
 
 **Sujata Patil**
 
-Aspiring Java Backend Developer
+ Java Backend Developer
 
 ---
 
